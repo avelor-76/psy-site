@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://psicologia.aversano.org/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://psicologia.aversano.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://psicologia.aversano.org/fr/"/>
+  </url>
+  <url>
+    <loc>https://psicologia.aversano.org/fr/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://psicologia.aversano.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://psicologia.aversano.org/fr/"/>
   </url>
 </urlset>
